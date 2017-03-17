@@ -47,6 +47,6 @@ Instead, a better approach would be to automate the whole process by:
 5. Register the game to master server
 6. Send a request to join the game.
 
-Framework actually contains the code that does this for you, there's more info in the 🔗 [Getting Started Guide](https://github.com/alvyxaz/barebones-masterserver/wiki/Getting-Started).
+Framework actually contains the code that does this for you, there's more info in the 🔗 [Getting Started Guide](https://github.com/alvyxaz/barebones-master-v1/wiki/Getting-Started).
 
 This way, when you hit a "Play" button in the editor, you go into the game instantly, without having to go through the "preparation" steps.

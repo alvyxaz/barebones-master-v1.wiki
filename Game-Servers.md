@@ -1,6 +1,6 @@
 ### History:
 
-* :warning: Current version: **v1.03**. Previous: [v1.02](https://github.com/alvyxaz/barebones-masterserver/wiki/Game-Servers/5e24bfd52ee7a50744fa3630973213c6baed8b6d)
+* :warning: Current version: **v1.03**. Previous: [v1.02](https://github.com/alvyxaz/barebones-master-v1/wiki/Game-Servers/5e24bfd52ee7a50744fa3630973213c6baed8b6d)
 
 ### Warning
 

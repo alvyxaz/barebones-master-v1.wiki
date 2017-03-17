@@ -25,7 +25,7 @@ To add modules, you simply add new game objects and attach module components (sc
 There are three ways in which you can start the Master Server:
 
 1. In the editor: `Master` component has a flag in the inspector called "**Auto Start In Editor**". When it's set, Master Server will be started automatically when you hit the Play button in the editor.
-2. Through command line arguments: 🔗 [Command Line Arguments](https://github.com/alvyxaz/barebones-masterserver/wiki/Command-Line-Arguments#list-of-supported-arguments)
+2. Through command line arguments: 🔗 [Command Line Arguments](https://github.com/alvyxaz/barebones-master-v1/wiki/Command-Line-Arguments#list-of-supported-arguments)
 3. By manually calling `Master.Start()` in your scripts.
 
 You'll probably want to start the server in editor when you're developing, through command line in production, and manually - if you have something special planned (a UI, for example).
@@ -40,7 +40,7 @@ You can connect to master server simply by calling
 
 `Connections.ClientToMaster.Connect(IpAddress, Port)`
 
-Or you can do it manually by creating a socket 🔗 [More info on Networking](https://github.com/alvyxaz/barebones-masterserver/wiki/Networking-API#connecting-with-a-client)
+Or you can do it manually by creating a socket 🔗 [More info on Networking](https://github.com/alvyxaz/barebones-master-v1/wiki/Networking-API#connecting-with-a-client)
 
 ## Modules Explained
 
@@ -56,7 +56,7 @@ So, to add new functionality (shop) to the master server, you can create a **Sho
 
 When working on a game, your Master Server will be a combination of custom modules and modules from the framework
 
-:link: [**More info about creating modules**](https://github.com/alvyxaz/barebones-masterserver/wiki/Creating-Modules)
+:link: [**More info about creating modules**](https://github.com/alvyxaz/barebones-master-v1/wiki/Creating-Modules)
 
 ℹ️ Its recommended to have modules as children of `Master` component, because then you can save it as a prefab and use in other scenes when developing. 
 
