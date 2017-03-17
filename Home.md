@@ -1,3 +1,22 @@
+:information_source: _This wiki is constantly updated, so it's not recommended to use the documentation provided with the asset - it's most likely outdated_
+
+--
+
+## NEWS
+
+### 2017 03 16
+Submitted the V2.0 to the asset store. While it's not approved, you can grab it from the private GitHub repository, or send me an e-mail with your invoice/order number, and I'll send you the .unitypackage.
+
+⚠️ **There's almost no documentation**. I'll start writing documentation **tomorrow** - feeling a bit burned out today 💀 
+
+If you find bugs or strange behaviours - let me know. For the past couple of weeks, I've been rushing, so I expect that we might need a few "hotfix'es" (Even AAA games need them, haha). I'd also like to hear your suggestions if you have any. I feel like V2.0 is a great base to achieve something great!
+
+I'll be at the Discord tomorrow. Today - I celebrate!
+
+**Discord server** for those who want to chat: [https://discord.gg/ZqGummZ](https://discord.gg/ZqGummZ)
+
+-----
+
 ## Contents Of The Wiki
 
 Under the hood, framework is quite simple, but variety of different concepts might be a bit difficult to grasp at first - these guides are here to help you find your away around it.
