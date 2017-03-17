@@ -10,37 +10,37 @@ _**If you found a section that's lacking**, or if you want something covered in 
 1. ⚠️ 🔴 [**Important Stuff**](https://github.com/alvyxaz/barebones-master-v1/wiki/Important-Stuff)
 1. [**Updates (v1.03.1)**](https://github.com/alvyxaz/barebones-master-v1/wiki/Updates) :new:
 1. :new: :fire: **From Scratch** -Great place to understand the framework
- 1. [**Introduction**](https://github.com/alvyxaz/barebones-master-v1/wiki/From-Scratch.-Introduction)
- 1. [**Setting Up Unity Projects**](https://github.com/alvyxaz/barebones-master-v1/wiki/From-Scratch.-Setting-Up-The-Projects)
- 1. [**Basic Master Server**](https://github.com/alvyxaz/barebones-master-v1/wiki/From-Scratch.-Creating-a-basic-Master-Server)
- 1. [**Basic Client**](https://github.com/alvyxaz/barebones-master-v1/wiki/From-Scratch.-Creating-a-Basic-Client)
- 1. [**Adding Authentication module**](https://github.com/alvyxaz/barebones-master-v1/wiki/From-Scratch.-Adding-Authentication)
- 1. [**Adding Games Module**](https://github.com/alvyxaz/barebones-master-v1/wiki/From-Scratch.-Adding-Games-Module)
- 1. [**Registering Game Server :new:**](https://github.com/alvyxaz/barebones-master-v1/wiki/From-Scratch.-Registering-a-Game-Server) - guide on how to register any kind of game server (even a fake one) to the master server
- 1. **Automating game server launching** ( ⚠️ I'm working on the V1.04 update, which will slightly change the way the framework sets up. It's going to take about a week to finish. (Date of writing: 2017.02.02). I'll finish this tutorial when the update is completed)
- 1. **Using what we know to setup an existing uNet game server** (WIP)
+   1. [**Introduction**](https://github.com/alvyxaz/barebones-master-v1/wiki/From-Scratch.-Introduction)
+   1. [**Setting Up Unity Projects**](https://github.com/alvyxaz/barebones-master-v1/wiki/From-Scratch.-Setting-Up-The-Projects)
+   1. [**Basic Master Server**](https://github.com/alvyxaz/barebones-master-v1/wiki/From-Scratch.-Creating-a-basic-Master-Server)
+   1. [**Basic Client**](https://github.com/alvyxaz/barebones-master-v1/wiki/From-Scratch.-Creating-a-Basic-Client)
+   1. [**Adding Authentication module**](https://github.com/alvyxaz/barebones-master-v1/wiki/From-Scratch.-Adding-Authentication)
+   1. [**Adding Games Module**](https://github.com/alvyxaz/barebones-master-v1/wiki/From-Scratch.-Adding-Games-Module)
+   1. [**Registering Game Server :new:**](https://github.com/alvyxaz/barebones-master-v1/wiki/From-Scratch.-Registering-a-Game-Server) - guide on how to register any kind of game server (even a fake one) to the master server
+   1. **Automating game server launching** ( ⚠️ I'm working on the V1.04 update, which will slightly change the way the framework sets up. It's going to take about a week to finish. (Date of writing: 2017.02.02). I'll finish this tutorial when the update is completed)
+   1. **Using what we know to setup an existing uNet game server** (WIP)
 1. Demo Related
- 1. [**Demo Explained**] (https://github.com/alvyxaz/barebones-master-v1/wiki/Demo-Explained)
- 1. [**Launching The Demo**] (https://github.com/alvyxaz/barebones-master-v1/wiki/Launching-The-Demo) - good place to start if you like to learn from an example
+   1. [**Demo Explained**] (https://github.com/alvyxaz/barebones-master-v1/wiki/Demo-Explained)
+   1. [**Launching The Demo**] (https://github.com/alvyxaz/barebones-master-v1/wiki/Launching-The-Demo) - good place to start if you like to learn from an example
 1. Development / Getting Started
- 1. [**Master Server And Modules**](https://github.com/alvyxaz/barebones-master-v1/wiki/Master-Server-And-Modules) - a short guide that will help you better understand what is the Master Server and how modules work
- 1. [**Integrating to uNET game**](https://github.com/alvyxaz/barebones-master-v1/wiki/Getting-Started) - short guide on implementing master server functionality in a simple uNET game.
- 1. [**Creating Modules**](https://github.com/alvyxaz/barebones-master-v1/wiki/Creating-Modules) - tutorial on how to extend master server functionality with your own modules
- 1. [**Networking API. Send, receive and handle messages**](https://github.com/alvyxaz/barebones-master-v1/wiki/Networking-API) - this guide contains examples that will help you get familiar with networking abstraction layer.
- 1. [**Tips on how to structure your project/scenes**](https://github.com/alvyxaz/barebones-master-v1/wiki/Project-Structure-Tips)
- 1. [**Database**](https://github.com/alvyxaz/barebones-master-v1/wiki/Database) :new:
- 1. [**Command Line Arguments**](https://github.com/alvyxaz/barebones-master-v1/wiki/Command-Line-Arguments) - a list of default arguments you can use when starting servers
+   1. [**Master Server And Modules**](https://github.com/alvyxaz/barebones-master-v1/wiki/Master-Server-And-Modules) - a short guide that will help you better understand what is the Master Server and how modules work
+   1. [**Integrating to uNET game**](https://github.com/alvyxaz/barebones-master-v1/wiki/Getting-Started) - short guide on implementing master server functionality in a simple uNET game.
+   1. [**Creating Modules**](https://github.com/alvyxaz/barebones-master-v1/wiki/Creating-Modules) - tutorial on how to extend master server functionality with your own modules
+   1. [**Networking API. Send, receive and handle messages**](https://github.com/alvyxaz/barebones-master-v1/wiki/Networking-API) - this guide contains examples that will help you get familiar with networking abstraction layer.
+   1. [**Tips on how to structure your project/scenes**](https://github.com/alvyxaz/barebones-master-v1/wiki/Project-Structure-Tips)
+   1. [**Database**](https://github.com/alvyxaz/barebones-master-v1/wiki/Database) :new:
+   1. [**Command Line Arguments**](https://github.com/alvyxaz/barebones-master-v1/wiki/Command-Line-Arguments) - a list of default arguments you can use when starting servers
 1. Modules
- 1. [**Authentication**] (https://github.com/alvyxaz/barebones-master-v1/wiki/Authentication)
- 1. [**Profiles Module**] (https://github.com/alvyxaz/barebones-master-v1/wiki/Player-Profiles)
- 1. [**Chat Module**](https://github.com/alvyxaz/barebones-master-v1/wiki/Chat-Module)
- 1. [**Game Rooms Module**](https://github.com/alvyxaz/barebones-master-v1/wiki/Game-Servers) - general overview, describing how game servers register to master.
- 1. [**Lobbies Module**](https://github.com/alvyxaz/barebones-master-v1/wiki/Lobbies-Module) :new:
- 1. [**Spawner Server**](https://github.com/alvyxaz/barebones-master-v1/wiki/Spawner-Server) - describes inner workings of spawner server and how you can use it to spawn game servers.
+   1. [**Authentication**] (https://github.com/alvyxaz/barebones-master-v1/wiki/Authentication)
+   1. [**Profiles Module**] (https://github.com/alvyxaz/barebones-master-v1/wiki/Player-Profiles)
+   1. [**Chat Module**](https://github.com/alvyxaz/barebones-master-v1/wiki/Chat-Module)
+   1. [**Game Rooms Module**](https://github.com/alvyxaz/barebones-master-v1/wiki/Game-Servers) - general overview, describing how game servers register to master.
+   1. [**Lobbies Module**](https://github.com/alvyxaz/barebones-master-v1/wiki/Lobbies-Module) :new:
+   1. [**Spawner Server**](https://github.com/alvyxaz/barebones-master-v1/wiki/Spawner-Server) - describes inner workings of spawner server and how you can use it to spawn game servers.
 1. Platform Specific
- 1. [**Mac OS Ceveats**](https://github.com/alvyxaz/barebones-master-v1/wiki/Mac-OS-Ceveats)
+   1. [**Mac OS Ceveats**](https://github.com/alvyxaz/barebones-master-v1/wiki/Mac-OS-Ceveats)
 1. Production
- 1. [**Hosting your game**](https://github.com/alvyxaz/barebones-master-v1/wiki/Hosting-Your-Game)
+   1. [**Hosting your game**](https://github.com/alvyxaz/barebones-master-v1/wiki/Hosting-Your-Game)
 
 ## Editing Source code
 
